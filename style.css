@@ -1,0 +1,13 @@
+.text-center{
+    text-align: center;
+}
+.bg{
+    background-color: coral;
+}
+.container{
+    border: 10px 10px solid gray;
+    background-color: white;
+}
+.shadow{
+    text-shadow: 3px 3px  rgb(1, 1, 1);
+}
